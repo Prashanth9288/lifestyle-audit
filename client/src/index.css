@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: oklch(0.55 0.25 260);
+  /* Deep Purple */
+  --color-primary-foreground: oklch(0.98 0 0);
+
+  --color-secondary: oklch(0.95 0.05 260);
+  --color-secondary-foreground: oklch(0.3 0.1 260);
+
+  --color-accent: oklch(0.7 0.2 320);
+  /* Pink/Magenta */
+  --color-accent-foreground: oklch(0.98 0 0);
+
+  --color-destructive: oklch(0.6 0.2 20);
+  --color-destructive-foreground: oklch(0.98 0 0);
+
+  --color-muted: oklch(0.95 0.02 260);
+  --color-muted-foreground: oklch(0.5 0.05 260);
+
+  --color-card: oklch(0.99 0 0);
+  --color-card-foreground: oklch(0.2 0.05 260);
+
+  --color-popover: oklch(1 0 0);
+  --color-popover-foreground: oklch(0.2 0.05 260);
+
+  --color-border: oklch(0.9 0.05 260);
+  --color-input: oklch(0.9 0.05 260);
+  --color-ring: oklch(0.55 0.25 260);
+
+  --radius: 0.75rem;
+}
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: var(--color-foreground);
+  background-color: oklch(0.98 0.01 260);
+  /* Light Lavender Tint */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, oklch(0.98 0.01 260) 0%, oklch(0.95 0.03 280) 100%);
+}
+
+/* Animations that can be used via standard classes or applied here if mostly CSS needed */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+}
